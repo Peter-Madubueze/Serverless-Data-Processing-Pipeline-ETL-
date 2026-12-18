@@ -6,11 +6,11 @@ This repository contains a serverless ETL pipeline prototype that uses AWS Lambd
 - **Transform** the data (convert text to uppercase)
 - **Load** the transformed data into a DynamoDB table
 
-## Project Status: Work in Progress (Prototype)
+## Prototype Scope
 
-This repository is an early prototype. The current code and templates are incomplete and are not ready for production use.
+This is a prototype of the extract, transform, and load flow. The Lambda handlers and CloudFormation template lay out the pipeline; the next steps below prepare it for deployment.
 
-Known limitations:
+Current limitations:
 
 - `cloudformation/etl-pipeline.yaml` still contains placeholder values (`your-account-id`, `your-lambda-role`, `your-code-bucket`) and sets the Lambda runtime to Python 3.8.
 - `lambda/load.py` currently writes a static record ID (`'1'`).
@@ -22,7 +22,7 @@ Replace those placeholders and review the Lambda handlers before attempting any 
 - `lambda/extract.py` — Reads an object from S3 using the incoming S3 event and returns the file contents.
 - `lambda/transform.py` — Converts the extracted text to uppercase.
 - `lambda/load.py` — Writes the transformed payload to the `ETLProcessedData` DynamoDB table with a static `id` of `'1'`.
-- `cloudformation/etl-pipeline.yaml` — Draft CloudFormation template for the three Lambda functions and the DynamoDB table.
+- `cloudformation/etl-pipeline.yaml` — CloudFormation template for the three Lambda functions and the DynamoDB table.
 - `doc/setup.md` — Setup notes for the pipeline components.
 
 ## Prerequisites

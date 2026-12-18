@@ -1,7 +1,3 @@
-Here's the updated `setup.md` guide for a **Serverless ETL** pipeline specifically designed for processing data into DynamoDB:
-
----
-
 # Setup Guide for Serverless ETL with DynamoDB
 
 This document provides a detailed guide for setting up a **Serverless ETL Pipeline** designed to process, transform, and load data into **Amazon DynamoDB**. The solution leverages AWS Lambda, S3, DynamoDB, and supporting AWS services.
@@ -246,5 +242,3 @@ Before you start, ensure you have:
 ---
 
 This guide ensures a seamless setup for your **Serverless ETL** pipeline with DynamoDB. Customize the configuration to match your application's specific requirements.
-
---- 
